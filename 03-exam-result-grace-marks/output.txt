@@ -1,0 +1,36 @@
+==============================================================================
+EXAMINATION RESULT WITH GRACE MARKS
+==============================================================================
+S01 Asha      88  92  85  90  95
+        PASS  ->  DISTINCTION
+
+S02 Bharat    40  38  42  36  34
+        PASS after grace of 1 mark(s)  ->  PASS
+
+S03 Chitra    30  33  80  85  90
+        PASS after grace of 7 mark(s)  ->  SECOND CLASS
+
+S04 Deepak    25  32  70  75  80
+        FAIL
+           - Maths failed with 25 (deficit 10 exceeds grace limit 8)
+
+S05 Esha      30  31  85  85  85
+        PASS after grace of 9 mark(s)  ->  SECOND CLASS
+
+S06 Farhan    30  32  34  80  85
+        FAIL
+           - Maths failed with 30 (grace not allowed: more than 2 subjects failed)
+           - Physics failed with 32 (grace not allowed: more than 2 subjects failed)
+           - Chemistry failed with 34 (grace not allowed: more than 2 subjects failed)
+
+S07 Gita      27  30  88  90  92
+        FAIL
+           - total grace 13 would exceed 10
+           - total grace 13 would exceed 10
+
+S08 Hema      35  35  35  35  35
+        PASS  ->  PASS
+
+------------------------------------------------------------------------------
+Passed: 5    Failed: 3    Total grace marks used: 17
+==============================================================================
