@@ -1,0 +1,29 @@
+=========================================
+HOLLOW DIAMOND (size 5)
+=========================================
+        1
+      1 2 1
+    1       1
+  1           1
+1               1
+  1           1
+    1       1
+      1 2 1
+        1
+
+=========================================
+NUMBER PYRAMID (size 5)
+=========================================
+        1
+      1 2 1
+    1 2 3 2 1
+  1 2 3 4 3 2 1
+1 2 3 4 5 4 3 2 1
+
+=========================================
+INVALID INPUT TESTS
+=========================================
+Diamond size must be an odd number >= 3
+Diamond size must be an odd number >= 3
+Pyramid size must be between 1 and 9
+Pyramid size must be between 1 and 9

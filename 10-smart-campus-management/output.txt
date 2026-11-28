@@ -1,0 +1,60 @@
+
+1 Add student   2 Attendance   3 Marks   4 Event   5 Allocate resource   6 Summary   0 Exit
+Choice: ID: Name: Student added
+
+1 Add student   2 Attendance   3 Marks   4 Event   5 Allocate resource   6 Summary   0 Exit
+Choice: ID: Name: Student added
+
+1 Add student   2 Attendance   3 Marks   4 Event   5 Allocate resource   6 Summary   0 Exit
+Choice: ID: Name: Invalid or duplicate student
+
+1 Add student   2 Attendance   3 Marks   4 Event   5 Allocate resource   6 Summary   0 Exit
+Choice: Student ID: Present? (y/n): Attendance recorded
+
+1 Add student   2 Attendance   3 Marks   4 Event   5 Allocate resource   6 Summary   0 Exit
+Choice: Student ID: Present? (y/n): Invalid attendance
+
+1 Add student   2 Attendance   3 Marks   4 Event   5 Allocate resource   6 Summary   0 Exit
+Choice: Student ID: Present? (y/n): Attendance recorded
+
+1 Add student   2 Attendance   3 Marks   4 Event   5 Allocate resource   6 Summary   0 Exit
+Choice: Student ID: Present? (y/n): Student not found
+
+1 Add student   2 Attendance   3 Marks   4 Event   5 Allocate resource   6 Summary   0 Exit
+Choice: Student ID: Present? (y/n): Attendance recorded
+
+1 Add student   2 Attendance   3 Marks   4 Event   5 Allocate resource   6 Summary   0 Exit
+Choice: Student ID: Mark (0-100): Mark recorded
+
+1 Add student   2 Attendance   3 Marks   4 Event   5 Allocate resource   6 Summary   0 Exit
+Choice: Student ID: Mark (0-100): Invalid mark
+
+1 Add student   2 Attendance   3 Marks   4 Event   5 Allocate resource   6 Summary   0 Exit
+Choice: Student ID: Mark (0-100): Invalid mark
+
+1 Add student   2 Attendance   3 Marks   4 Event   5 Allocate resource   6 Summary   0 Exit
+Choice: Student ID: Event name: Event registered
+
+1 Add student   2 Attendance   3 Marks   4 Event   5 Allocate resource   6 Summary   0 Exit
+Choice: Student ID: Event name: Invalid or duplicate event
+
+1 Add student   2 Attendance   3 Marks   4 Event   5 Allocate resource   6 Summary   0 Exit
+Choice: Resource name: Quantity: Resource allocated
+
+1 Add student   2 Attendance   3 Marks   4 Event   5 Allocate resource   6 Summary   0 Exit
+Choice: Resource name: Quantity: Invalid or unavailable quantity
+
+1 Add student   2 Attendance   3 Marks   4 Event   5 Allocate resource   6 Summary   0 Exit
+Choice: Resource name: Quantity: Resource not found
+
+1 Add student   2 Attendance   3 Marks   4 Event   5 Allocate resource   6 Summary   0 Exit
+Choice: Invalid menu choice
+
+1 Add student   2 Attendance   3 Marks   4 Event   5 Allocate resource   6 Summary   0 Exit
+Choice: Students: 2
+S1 Asha attendance: 100.0 %; average: 85.0 ; events: ['Science Fair']
+S2 Ravi attendance: 0.0 %; average: 0.0 ; events: []
+Resources: [['Rooms', 3], ['Projectors', 3]]
+
+1 Add student   2 Attendance   3 Marks   4 Event   5 Allocate resource   6 Summary   0 Exit
+Choice: 

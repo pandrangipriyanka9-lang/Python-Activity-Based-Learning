@@ -1,0 +1,40 @@
+==============================================================================
+MULTI-BRANCH SALES COMPARISON  (5 days)
+==============================================================================
+Main branch
+  Product      D1     D2     D3     D4     D5    Total
+  Rice        120    130    110    140    125      625
+  Sugar        80     90     85     95     90      440
+  Oil         200    210    190    220    205     1025
+  Tea          50     60     55     65     55      285
+  Branch total: 2375    Best product: Oil (1025)
+
+City branch
+  Product      D1     D2     D3     D4     D5    Total
+  Rice        100    110    105    115    105      535
+  Sugar       120    125    115    130    120      610
+  Oil         150    160    145    155    150      760
+  Tea          70     75     65     80     70      360
+  Branch total: 2265    Best product: Oil (760)
+
+Town branch
+  Product      D1     D2     D3     D4     D5    Total
+  Rice         90     95     85    100     90      460
+  Sugar        60     65     55     70     60      310
+  Oil         110    115    105    120    110      560
+  Tea         130    140    125    145    135      675
+  Branch total: 2005    Best product: Tea (675)
+
+------------------------------------------------------------------------------
+Branch totals and ranking:
+  1. Main   2375
+  2. City   2265
+  3. Town   2005
+------------------------------------------------------------------------------
+Overall product totals:
+  Rice     1620
+  Sugar    1360
+  Oil      2345
+  Tea      1320
+Best product overall: Oil (2345)
+==============================================================================
